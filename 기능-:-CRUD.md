@@ -32,8 +32,8 @@ void readReseveration(Reseveration s){
 ```
 
 
-* Update
-> 예약자 정보 수정(업데이트)에 사용되는 함수
+- Update
+  > 예약자 정보 수정(업데이트)에 사용되는 함수
 
 ```C
 int updateReseveration(Reseveration *s){
@@ -57,8 +57,8 @@ int updateReseveration(Reseveration *s){
 ```
 
 
-* Delete
-> 예약자 정보 삭제에 사용되는 함수
+- Delete
+  > 예약자 정보 삭제에 사용되는 함수
 ```C
 int deleteReseveration(Reseveration *s){
     s->phone_no=-1;

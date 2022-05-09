@@ -42,4 +42,4 @@
    > * 김희송 : contributor
    > * 김한결 : main 담당
 
-# [[개발일지|https://github.com/2022OSS-teampro/TeamProject.wiki.git]]
+# [[개발일지|개발일지]]

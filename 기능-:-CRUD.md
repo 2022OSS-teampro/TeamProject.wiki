@@ -1,6 +1,6 @@
 # CRUD
 
-- Create 
+## Create 
   > 스터디 카페 예약하는 사람의 정보 추가하는 함수
 
 ```C
@@ -23,7 +23,7 @@ int addReseveration(Reseveration *s){
 };
 ```
 
-- Read
+## Read
   > 예약자의 정보를 읽어서 출력하는 함수 , 예약자의 리스트 함수와 함께서 사용
 ```C
 void readReseveration(Reseveration s){
@@ -32,7 +32,7 @@ void readReseveration(Reseveration s){
 ```
 
 
-- Update
+## Update
   > 예약자 정보 수정(업데이트)에 사용되는 함수
 
 ```C
@@ -57,7 +57,7 @@ int updateReseveration(Reseveration *s){
 ```
 
 
-- Delete
+## Delete
   > 예약자 정보 삭제에 사용되는 함수
 ```C
 int deleteReseveration(Reseveration *s){
@@ -67,5 +67,7 @@ int deleteReseveration(Reseveration *s){
 };
 ```
 
-
+- - -
+## list 함수
+>> 다중 데이터구조를 처리하기 위한 함수 , 예약자 리스트를 출력하는 부분이다
 

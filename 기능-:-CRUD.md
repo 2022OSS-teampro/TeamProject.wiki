@@ -79,3 +79,16 @@ void list(Reseveration *s,int count){
     printf("\n");
 }
 ```
+
+## selectDataNo 함수
+> 데이타 번호 선택에 사용되는 함수 (Delete, Update 에 사용)
+```C
+int selectDataNo(Reseveration *s, int count){
+    int no;
+    list(s,count);
+    printf("번호는 (취소:0)?");
+    scanf("%d",&no);
+    getchar();
+    return no;
+}
+```

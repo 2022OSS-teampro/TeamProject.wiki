@@ -1,5 +1,3 @@
-# CRUD
-
 ## Create 
   > 스터디 카페 예약하는 사람의 정보 추가하는 함수
 
@@ -69,5 +67,15 @@ int deleteReseveration(Reseveration *s){
 
 - - -
 ## list 함수
->> 다중 데이터구조를 처리하기 위한 함수 , 예약자 리스트를 출력하는 부분이다
-
+> 다중 데이터구조를 처리하기 위한 함수 , 예약자 리스트를 출력하는 부분이다
+```C
+void list(Reseveration *s, int count){
+    printf("\n 이름    전화번호    자리    예약 기간\n");
+    for(int i = 0 ; i < count ; i++){
+        if(s[i].phone_no == -1)
+            continue;
+        printf("%d ", i+1);
+        readReseveration(s[i]);
+    }
+}
+```
